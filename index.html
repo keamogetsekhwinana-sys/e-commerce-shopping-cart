@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Displays the current service worker caching status. -->
+    <p id="cache-message">Checking cache resources...</p>
+
+    <h1>My Shopping Cart</h1>
+    <h2>Welcome to Our Store</h2>
+
+    <!-- Product catalogue displays all available products. -->
+    <section id="product-catalog">
+        <h2>Products</h2>
+        <div id="products"></div>
+    </section>
+
+    <!-- Shopping cart displays selected products and total price. -->
+    <section id="shopping-cart">
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items"></div>
+
+        <h3>Total: R<span id="total-price">0.00</span></h3>
+
+        <button id="clear-cart">Clear Cart</button>
+    </section>
+
+    <!-- Allows users to personalise their shopping experience. -->
+    <section id="user-preferences">
+        <h2>Display Preferences</h2>
+
+        <button id="set-name">Enter Your Name</button>
+        <p id="welcome-message"></p>
+
+        <!-- Users can select their preferred font family. -->
+        <label for="font-family">Choose font:</label>
+        <select id="font-family">
+            <option value="Arial">Arial</option>
+            <option value="Times New Roman">Times New Roman</option>
+        </select>
+
+        <button id="reset-preferences">Reset Preferences</button>
+    </section>
+
+    <!-- Connects the HTML page to the shopping cart JavaScript. -->
+    <script src="script.js"></script>
+</body>
+</html>
